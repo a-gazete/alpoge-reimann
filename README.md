@@ -1,4 +1,4 @@
-# alpoge-reimann
+# Alpöge's Proof of Reimann Conjecture – The Reactions
 
 Mathematical logic and proof techniques have been studied for over a century by now. Functional programming, well I'd say it is about to hit a century. As for the technologies – the theoretical aspects of it Theoretical proofs, mathematical proofs along with AI techniques are experimented on various computer tools for decades. Such attempts started way before Alpöge was even born. There are proof assistant machines, kernels, algorithms that have been constantly studied since 60s, 70s, if not earlier in various fields of computer science and mathematics areas. Those actively working in these fields could give more details. But these are open facts. 
 
