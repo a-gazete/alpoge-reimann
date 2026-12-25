@@ -16,7 +16,7 @@ David Eisenbud also says, much to his misfortune,  https://www.youtube.com/watch
 One other claim that another proof of Riemann hypothesis came up at around, no, no, not around, exactly the same time – well, with a day’s difference, an incomplete “proof” but hey, the “essence” of it is there https://www.youtube.com/watch?v=PjGlt3y-Nco&t=76s.
 Yet another name in the field https://www.math.columbia.edu/~harris/, https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/ trying to condemn Alpöge –  collecting signatures against him and, he sees nothing wrong with it I guess.
 
-The worst to the claims against Alpöge’s proof of Reimann’s conjecture is that, those claims totally disregard human capability over AI. AI didn’t prove it. AI is probed to prove. Like conducting an orchestra which is harder than playing the instruments/each in it and demands ability to play them/each. For some quests like the proof of Reimann’s conjecture, it spans several different areas of Mathematics (part of why it’s been a challenging conjencture) and thus demands high proficiency in those areas. Pathetic that they can’t envision human capabilities above AI.
+The worst to the claims against Alpöge’s proof of Reimann’s conjecture is that, those claims totally disregard human capability over AI. AI didn’t prove it. AI is probed to prove. Like conducting an orchestra which is harder than playing the instruments/each in it and demands ability to play them/each. For some quests like the proof of Reimann’s conjecture, it spans several different areas of Mathematics (part of why it’s been a challenging conjencture) and thus demands high proficiency in those areas. Disconcerting that they cannot conceive of human capabilities transcending AI.
 
 I wouldn’t know whether Alpöge’s proof holds. But, the reactions to it, especially those 3-4 hundred signatures’ excommunication attempt, is nothing but unprofessional, unethical, and unacademic. Ah – and, misguided. You attack the proof, not the person proposing it. 
 
@@ -30,4 +30,4 @@ P.S.: The author of these lines doesn’t any know/of Levent Alpöge or any othe
 
 ---
 
-"Wooaaaaaa, I forgot my calculator at home. It doesn't count." – quote from  a first-grader 
+"Wooaaaaaa, I forgot my calculator at home. It doesn't count." – quote from  a 1st-grader 
